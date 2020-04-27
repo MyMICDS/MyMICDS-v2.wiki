@@ -1,0 +1,3 @@
+
+<h2>Back-End Config File</h2>
+Once you have the info, navigate to `src/libs/` and look for a file called `config.example.js`. This will copy a config example file to config.js, which is now your personal copy. <b>DO NOT MAKE ANY EDITS TO config.example.js</b>. Edit config.js with the text editor of your choice, and paste in all the information you got from the senior devs into the correct slots. Save that, and let's move on the next step!
